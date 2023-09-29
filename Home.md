@@ -1,1 +1,1 @@
-Welcome to the miridosarblx.github.com wiki!
+Welcome to the MiridosaRBLX official Developer Camp! Here, you can find code samples!
